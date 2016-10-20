@@ -1,0 +1,40 @@
+[up](operateOnEveryFileCookbook.md)
+
+# operate on every file, dry run
+
+## `python -O orgFixLinks.py -udDlq -L debug -N 100 -t 60`
+
+### explanation of required arguments
+
+#### [`-D, --dryRun`](dryRunMode.md)
+required to do a dry run
+
+#### [`-d, --debug`](debugMode.md)
+required to do debug mode
+
+### explanation of optional arguments
+
+#### [`-O`](skipAssert.md)
+
+#### [`-u, --userFixesLinks`](userFixesLink.md)
+
+#### [`-l, --showLog`](showLog.md)
+this is a mixed blessing.  on the one hand, you can inspect how each file would
+be rewritten.  on the other hand, having the script stop after each file and
+display the log slows things down tremendously.  in debug mode, a breakpoint can
+also pause execution, so -l is less necessary
+
+#### [`-q, --quickMode`](quickmode.md)
+speed things up at the risk of missing the latest file revisions
+
+#### `-L, --loggingLevel`
+`-L debug` means log at info level and higher.  if you log at debug level
+(default; no flag needed), the resulting log file can be very long, but is
+useful for debugging.
+
+#### `-N, --maxFilesToSpider`
+max number of files to walk; an integer.  if you really intend to walk every
+file, omit this flag
+
+#### `-t, --maxTimeToSpider`
+quit on timeout.  if you really intend to walk every file, omit this flag

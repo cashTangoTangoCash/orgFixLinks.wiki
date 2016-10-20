@@ -1,0 +1,30 @@
+[up](operateOnEveryFileCookbook.md)
+
+# operate on every file
+
+## `python -O orgFixLinks.py -unq -L debug -N 100 -t 60`
+
+### explanation of optional arguments
+
+#### [`-O`](skipAssert.md)
+will speed up execution at the risk of ignoring some errors
+
+#### [`-u, --userFixesLinks`](userFixesLink.md)
+
+#### `-n, --noSpideringStopViaKeystroke`
+user cannot stop spidering by hitting enter key.
+
+#### [`-q, --quickMode`](quickmode.md)
+speed things up at the risk of missing the latest file revisions
+
+#### `-L, --loggingLevel`
+`-L debug` means log at info level and higher.  if you log at debug level
+(default; no flag needed), the resulting log file can be very long, but is
+useful for debugging.
+
+#### `-N, --maxFilesToSpider`
+max number of files to walk; an integer.  if you really intend to walk every
+file, omit this flag
+
+#### `-t, --maxTimeToSpider`
+quit on timeout.  if you really intend to walk every file, omit this flag
