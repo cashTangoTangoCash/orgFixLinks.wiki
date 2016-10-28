@@ -1,15 +1,15 @@
-[up](programmingNotes.md)
+[up](programmingNotes)
 
 # scheme of a unique ID inside each org file
 
 The script inserts a 'unique ID' inside each org file that it operates on; see
-line after `* status` in [Fig 2](whyOrgFixLinks.md).  The idea is that a link to
+line after `* status` in [Fig 2](whyOrgFixLinks).  The idea is that a link to
 an org file can still be repaired via identifying the file by the unique ID
 inside it, even if the file is renamed and relocated.  A unique ID is formed
 from a timestamp and several random integers.
 
-A record of unique IDs is kept in two places (redundant): [a SQLite database](whySQLite.md)
-and [the machine-generated header](header.md).
+A record of unique IDs is kept in two places (redundant): [a SQLite database](whySQLite)
+and [the machine-generated header](header).
 
 ## problems with current scheme v.9
 

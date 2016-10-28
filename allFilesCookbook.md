@@ -1,4 +1,4 @@
-[up](operateOnEveryFileCookbook.md)
+[up](operateOnEveryFileCookbook)
 
 # operate on every file
 
@@ -6,15 +6,15 @@
 
 ### explanation of optional arguments
 
-#### [`-O`](skipAssert.md)
+#### [`-O`](skipAssert)
 will speed up execution at the risk of ignoring some errors
 
-#### [`-u, --userFixesLinks`](userFixesLink.md)
+#### [`-u, --userFixesLinks`](userFixesLink)
 
 #### `-n, --noSpideringStopViaKeystroke`
 user cannot stop spidering by hitting enter key.
 
-#### [`-q, --quickMode`](quickmode.md)
+#### [`-q, --quickMode`](quickmode)
 speed things up at the risk of missing the latest file revisions
 
 #### `-L, --loggingLevel`

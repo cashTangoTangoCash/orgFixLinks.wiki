@@ -1,4 +1,4 @@
-[up](operateOnEveryFileCookbook.md)
+[up](operateOnEveryFileCookbook)
 
 # operate on every file, dry run
 
@@ -6,25 +6,25 @@
 
 ### explanation of required arguments
 
-#### [`-D, --dryRun`](dryRunMode.md)
+#### [`-D, --dryRun`](dryRunMode)
 required to do a dry run
 
-#### [`-d, --debug`](debugMode.md)
+#### [`-d, --debug`](debugMode)
 required to do debug mode
 
 ### explanation of optional arguments
 
-#### [`-O`](skipAssert.md)
+#### [`-O`](skipAssert)
 
-#### [`-u, --userFixesLinks`](userFixesLink.md)
+#### [`-u, --userFixesLinks`](userFixesLink)
 
-#### [`-l, --showLog`](showLog.md)
+#### [`-l, --showLog`](showLog)
 this is a mixed blessing.  on the one hand, you can inspect how each file would
 be rewritten.  on the other hand, having the script stop after each file and
 display the log slows things down tremendously.  in debug mode, a breakpoint can
 also pause execution, so -l is less necessary
 
-#### [`-q, --quickMode`](quickmode.md)
+#### [`-q, --quickMode`](quickmode)
 speed things up at the risk of missing the latest file revisions
 
 #### `-L, --loggingLevel`

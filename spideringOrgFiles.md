@@ -1,4 +1,4 @@
-[up](basicScriptFeatures.md)
+[up](basicScriptFeatures)
 
 # spidering org files
 

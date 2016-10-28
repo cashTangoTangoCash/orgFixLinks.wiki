@@ -1,4 +1,4 @@
-[up](usageCookbook.md)
+[up](usageCookbook)
 
 # command line usage blurb
 

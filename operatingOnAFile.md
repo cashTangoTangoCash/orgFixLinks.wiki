@@ -1,4 +1,4 @@
-[up](basicScriptFeatures.md)
+[up](basicScriptFeatures)
 
 # operating on an org file
 

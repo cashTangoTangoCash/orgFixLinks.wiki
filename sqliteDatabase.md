@@ -1,8 +1,8 @@
-[up](programmingNotes.md)
+[up](programmingNotes)
 
 # SQLite database
 
-[why the sqlite database](whySQLite.md)?
+[why the sqlite database](whySQLite)?
 
 The script still works if the database is lost.
 

@@ -1,29 +1,29 @@
 Intro
 
-* [why orgFixLinks](whyOrgFixLinks.md)?
+* [why orgFixLinks](whyOrgFixLinks)?
 
-* [user prerequisites](prerequisites.md)
+* [user prerequisites](prerequisites)
 
 * **the real documentation is the source code.**  this wiki is unlikely to become so
   clear and detailed that reading the source code is redundant.
 
-[State of Development](stateOfDev.md)
+[State of Development](stateOfDev)
 
 Installation
 
-* [Linux](installOnLinux.md)
+* [Linux](installOnLinux)
 
-* ~~[Windows](installOnWindows.md)~~
+* ~~[Windows](installOnWindows)~~
 
-* ~~[Mac](installOnMac.md)~~
+* ~~[Mac](installOnMac)~~
 
-[Cookbook](usageCookbook.md)
+[Cookbook](usageCookbook)
 
-[Basic Script Features](basicScriptFeatures.md)
+[Basic Script Features](basicScriptFeatures)
 
-[Troubleshooting](troubleshooting.md)
+[Troubleshooting](troubleshooting)
 
-[Technical notes](programmingNotes.md)
+[Technical notes](programmingNotes)
 
 Project & Community: see README.md, LICENSE.txt
 

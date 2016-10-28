@@ -1,21 +1,21 @@
-[up](home.md)
+[up](home)
 
 # basic script features
 
-* [operating on a file](operatingOnAFile.md)
+* [operating on a file](operatingOnAFile)
 
-* [spidering org files](spideringOrgFiles.md)
+* [spidering org files](spideringOrgFiles)
 
-* [repairing links](repairingLinks.md) 
+* [repairing links](repairingLinks) 
 
-* [each org file given a unique ID](uniqueID.md)
+* [each org file given a unique ID](uniqueID)
 
-* [each org file given a header with lists of links, tags](header.md)
+* [each org file given a header with lists of links, tags](header)
 
-* [dry run mode](dryRunMode.md)
+* [dry run mode](dryRunMode)
 
-* [debug mode](debugMode.md)
+* [debug mode](debugMode)
 
-* [quick mode](quickmode.md)
+* [quick mode](quickmode)
 
 

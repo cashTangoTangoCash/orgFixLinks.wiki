@@ -1,4 +1,4 @@
-[up](operateOnEveryFileCookbook.md)
+[up](operateOnEveryFileCookbook)
 
 # operate on every file, dry run
 
@@ -6,24 +6,24 @@
 
 ### explanation of required arguments
 
-#### [`-D, --dryRun`](dryRunMode.md)
+#### [`-D, --dryRun`](dryRunMode)
 required to do a dry run
 
 ### explanation of optional arguments
 
-#### [`-O`](skipAssert.md)
+#### [`-O`](skipAssert)
 
-#### [`-u, --userFixesLinks`](userFixesLink.md)
+#### [`-u, --userFixesLinks`](userFixesLink)
 
 #### `-n, --noSpideringStopViaKeystroke`
 user cannot stop spidering by hitting enter key.
 
-#### [`-l, --showLog`](showLog.md)
+#### [`-l, --showLog`](showLog)
 this is a mixed blessing.  on the one hand, you can inspect how each file would
 be rewritten.  on the other hand, having the script stop after each file and
 display the log slows things down tremendously.
 
-#### [`-q, --quickMode`](quickmode.md)
+#### [`-q, --quickMode`](quickmode)
 speed things up at the risk of missing the latest file revisions
 
 #### `-L, --loggingLevel`

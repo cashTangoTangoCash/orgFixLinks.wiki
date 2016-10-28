@@ -1,4 +1,4 @@
-[up](home.md)
+[up](home)
 
 # installation on Linux
 
@@ -12,12 +12,12 @@ About Emacs:
 > GNU Emacs 24.3.1 (x86_64-pc-linux-gnu, GTK+ Version 3.10.7)
 >  of 2014-03-07 on lamiak, modified by Debian
  
-No modification of your .emacs file should be necessary.  [I](origDevBackground.md) did have to make one
+No modification of your .emacs file should be necessary.  [I](origDevBackground) did have to make one
 modification in order to enable linking to a page in a pdf file:
 
 <https://lists.gnu.org/archive/html/emacs-orgmode/2010-04/msg01242.html>
 
-Recommended but optional: [set up a virtual environment](virtualenvSetup.md)
+Recommended but optional: [set up a virtual environment](virtualenvSetup)
 
 Output of `pip list` in my virtual environment:
 

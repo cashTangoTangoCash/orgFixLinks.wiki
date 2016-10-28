@@ -1,4 +1,4 @@
-[up](basicScriptFeatures.md)
+[up](basicScriptFeatures)
 
 # dry run mode `-D, --dryRun`
 

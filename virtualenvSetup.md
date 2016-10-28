@@ -2,14 +2,14 @@
 
 <http://docs.python-guide.org/en/latest/dev/virtualenvs/>
 
-[I](origDevBackground.md) haven't spent much time trying to understand
-virtualenv.  [I](origDevBackground.md) got the impression that it establishes a
+[I](origDevBackground) haven't spent much time trying to understand
+virtualenv.  [I](origDevBackground) got the impression that it establishes a
 local Python installation that remains frozen in time so your script will not
 stop working due to system-wide updates to Python or whatever else you install
 in the virtual environment.  The idea of never having to update my Python script
 seems attractive.
 
-The workflow [I](origDevBackground.md) found is:
+The workflow [I](origDevBackground) found is:
 
 
 ##first time setup

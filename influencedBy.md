@@ -1,4 +1,4 @@
-[up](programmingNotes.md)
+[up](programmingNotes)
 
 # script is influenced by
 

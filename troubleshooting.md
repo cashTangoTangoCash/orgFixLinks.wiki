@@ -1,6 +1,6 @@
-[up](home.md)
+[up](home)
 
-Most of the problems [the original developer](origDevBackground.md) has had with
+Most of the problems [the original developer](origDevBackground) has had with
 this script have been programming errors.  There seems to be little a user can
 do without knowledge of Python, SQLite, etc.
 

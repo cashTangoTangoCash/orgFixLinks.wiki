@@ -1,11 +1,11 @@
-[up](home.md)
+[up](home)
 
 # usage cookbook
 
-* [command line usage blurb](usageBlurb.md)
+* [command line usage blurb](usageBlurb)
 
-* [operating on a single file](operateOnOneFileCookbook.md)
+* [operating on a single file](operateOnOneFileCookbook)
 
-* [operate on every file in /home/username/Documents](operateOnEveryFileCookbook.md)
+* [operate on every file in /home/username/Documents](operateOnEveryFileCookbook)
 
-* [spider starting from a given file](spiderFromGivenFileCookbook.md)
+* [spider starting from a given file](spiderFromGivenFileCookbook)

@@ -1,8 +1,8 @@
-[up](programmingNotes.md)
+[up](programmingNotes)
 
 # symlinks
 
-For some reason, [I](origDevBackground.md) experience quite a bit of confusion with symlinks.
+For some reason, [I](origDevBackground) experience quite a bit of confusion with symlinks.
 
 Things are simplified when operating on an org file by replacing a symlink with
 its target.

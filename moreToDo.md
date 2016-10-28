@@ -1,4 +1,4 @@
-[up](programmingNotes.md)
+[up](programmingNotes)
 
 # list of more that could be done with this script
 
@@ -7,7 +7,7 @@
 * some users might not want script v.9 to change tags that are all caps to all
   lowercase; this could become a command line option
 
-* [header](header.md) added to org files to be optional (some users might not want it)
+* [header](header) added to org files to be optional (some users might not want it)
 
 * links with a wildcard, such as `./wild*ard`; emacs knows what to do but this
   script does not
@@ -16,7 +16,7 @@
 
 * script to be able to test itself automatically; seems hard to do comprehensively
 
-* a list of google searches to go in [header](header.md)
+* a list of google searches to go in [header](header)
 
 * python script to communicate with org mode instead of being entirely separate
 
@@ -35,7 +35,7 @@
 
 * progress bar or similar for situational awareness while script is processing
 
-* [add list of weblinks to header](weblinks.md)
+* [add list of weblinks to header](weblinks)
 
 * was unable to quickly find a way to install sqlite in a virtualenv
 
@@ -52,7 +52,7 @@
 * script might need to better communicate to user how to preview how org file
   will be rewritten; script generally needs overhaul for user friendliness
 
-* current wiki is plagued by the kind of documentation [I](origDevBackground.md)
+* current wiki is plagued by the kind of documentation [I](origDevBackground)
   hate trying to read, like defining a thing as thing.  But it's so easy and
   quick to write.
 

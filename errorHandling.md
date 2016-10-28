@@ -1,4 +1,4 @@
-[up](programmingNotes.md)
+[up](programmingNotes)
 
 # error handling
 
@@ -9,7 +9,7 @@ goal: spider to keep going despite running into errors in processing a file
 
 user defined error classes
 
-[python -O](skipAssert.md): the -O flag turns off assert statements, of which there are many.
+[python -O](skipAssert): the -O flag turns off assert statements, of which there are many.
 
 ## more that could be done (TODO)
 

@@ -1,4 +1,4 @@
-[up](usageCookbook.md)
+[up](usageCookbook)
 
 # cookbook: operating on a single org file
 
@@ -6,7 +6,7 @@
 
 1.  open a terminal & cd into the folder where you put the script orgFixLinks.py
 
-2.  if you installed a virtualenv, do a few steps in [virtualenv setup](virtualenvSetup.md)
+2.  if you installed a virtualenv, do a few steps in [virtualenv setup](virtualenvSetup)
 
 ## in terminal, enter a desired version of: `python -O orgFixLinks.py -udDl -f /home/username/Documents/myOrgFilename.org -N 1`
 
@@ -20,13 +20,13 @@ stop after 1 file
 
 ### explanation of optional arguments
 
-#### [`-O`](skipAssert.md)
+#### [`-O`](skipAssert)
 
-#### [`-u, --userFixesLinks`](userFixesLink.md)
+#### [`-u, --userFixesLinks`](userFixesLink)
 
-#### [`-d, --debug`](debugMode.md)
+#### [`-d, --debug`](debugMode)
 
-#### [`-D, --dryRun`](dryRunMode.md)
+#### [`-D, --dryRun`](dryRunMode)
 
-#### [`-l, --showLog`](showLog.md)
+#### [`-l, --showLog`](showLog)
 

@@ -1,12 +1,12 @@
-[up](home.md)
+[up](home)
 
 # technical notes
 
 * script version .9
 
-* [background of original developer](origDevBackground.md)
+* [background of original developer](origDevBackground)
 
-* [script is influenced by](influencedBy.md)
+* [script is influenced by](influencedBy)
 
 * use ipython to write code, pudb to debug
 
@@ -14,27 +14,27 @@
 
 * [org mode links](http://orgmode.org/manual/Hyperlinks.html#Hyperlinks)
 
-* [symlinks](symlinks.md)
+* [symlinks](symlinks)
 
-* [repairing broken links in an org file](repairingLinks.md)
+* [repairing broken links in an org file](repairingLinks)
 
-* [scheme of a unique ID for an org file](uniqueID.md)
+* [scheme of a unique ID for an org file](uniqueID)
 
-* [sqlite database](sqliteDatabase.md)
+* [sqlite database](sqliteDatabase)
 
-* [logging](logging.md)
+* [logging](logging)
 
-* [error handling](errorHandling.md)
+* [error handling](errorHandling)
 
-* [regular expressions](regexNotes.md)
+* [regular expressions](regexNotes)
 
 * multithreading for letting user quit spidering by hitting a key
 
-* [Test scripts for orgFixLinks.py](testScripts.md)
+* [Test scripts for orgFixLinks.py](testScripts)
 
-* [a general list of more that could be done](moreToDo.md)
+* [a general list of more that could be done](moreToDo)
 
-## stuff [I](origDevBackground.md) did not look at, but which is relevant
+## stuff [I](origDevBackground) did not look at, but which is relevant
 
 * documentation for emacs, org mode
 

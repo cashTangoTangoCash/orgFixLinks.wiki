@@ -1,4 +1,4 @@
-[up](repairingLinks.md)
+[up](repairingLinks)
 
 # ask user to fix a link manually
 

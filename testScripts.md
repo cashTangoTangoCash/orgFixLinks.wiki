@@ -1,4 +1,4 @@
-[up](programmingNotes.md)
+[up](programmingNotes)
 
 # separate scripts that perform tests on orgFixLinks.py
 
@@ -14,7 +14,7 @@ orgFixLinks.py, but have value as an indicator.
 
 ## regexForVariousLinksInOrgMode1.py
 
-see [notes on regular expressions](regexNotes.md)
+see [notes on regular expressions](regexNotes)
 
 ### more to do (TODO)
 

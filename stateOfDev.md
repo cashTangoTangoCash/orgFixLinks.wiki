@@ -1,4 +1,4 @@
-[up](home.md)
+[up](home)
 
 # state of development
 
