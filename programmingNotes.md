@@ -8,7 +8,8 @@
 
 * [script is influenced by](influencedBy)
 
-* use ipython to write code, pudb to debug
+* used ipython to write code, pudb to debug; really should have used unit
+  testing test-first style
 
 * outline mode in emacs to work on lengthy python script: essential
 

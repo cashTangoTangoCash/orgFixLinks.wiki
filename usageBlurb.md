@@ -10,8 +10,7 @@ In terminal, typing `orgFixLinks -h` prints the usage message:
 
 >-`u, --userFixesLinks`: when automatic link repair fails and it makes sense to do so, prompt user to fix broken links manually (menu-driven)
 
->`-n, --noSpideringStopViaKeystroke`: disable stopping spidering via typing
->anything then hitting enter key.  also set by -d.
+>`-n, --noSpideringStopViaKeystroke`: normally spidering can be stopped via typing anything then hitting enter key; -n disables this.  also set by -d.
 
 >`-d, --debug`:  run script in pudb.  additionally sets -n.
 
@@ -44,3 +43,7 @@ In terminal, typing `orgFixLinks -h` prints the usage message:
 >example call:
 
 >`python -O orgFixLinks.py -uD -f /home/userName/Documents/myOrgFilename.org -N 20 -t 300`
+
+> 
+
+>a separate script that carries out some automated tests of this script is orgFixLinksTests.py 

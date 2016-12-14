@@ -25,6 +25,6 @@ Installation
 
 [Technical notes](programmingNotes)
 
-Project & Community: see README.md, LICENSE.txt
+Project & Community: see [README.md](https://github.com/cashTangoTangoCash/orgFixLinks/blob/master/README), [LICENSE.txt](https://github.com/cashTangoTangoCash/orgFixLinks/blob/master/LICENSE.txt)
 
 

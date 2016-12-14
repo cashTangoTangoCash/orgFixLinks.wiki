@@ -4,17 +4,17 @@
 
 * see TODO in this wiki
 
+* move to python 3 since python 2 support will end
+
 * some users might not want script v.9 to change tags that are all caps to all
   lowercase; this could become a command line option
 
 * [header](header) added to org files to be optional (some users might not want it)
 
-* links with a wildcard, such as `./wild*ard`; emacs knows what to do but this
-  script does not
+* links with a wildcard, such as `./wild*ard`; emacs knows what to do with such
+  links, but orgFixLinks does not
   
 * generally streamline script to run faster
-
-* script to be able to test itself automatically; seems hard to do comprehensively
 
 * a list of google searches to go in [header](header)
 

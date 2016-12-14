@@ -20,7 +20,7 @@ do a dry run and preview how a file will be rewritten.
 ## Long answer
 
 [I](origDevBackground) wrote over *800 org files*, which reside on my local
-disk.  Spending more time making notes than actually doing something.
+disk.  It seems like more time is spent making notes than actually doing things.
 
 Before this script, a raw printout of a typical file from my collection looked like:
 
