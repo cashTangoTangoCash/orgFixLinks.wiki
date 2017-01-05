@@ -92,6 +92,8 @@ are not already in database.
 Early on, idea of [a unique ID inside an org file](uniqueID) seemed like it
 would accomplish [what I was trying to do](whyOrgFixLinks), so [I](origDevBackground) went with it.
 
+### see also: [blacklisting](blacklisting)
+
 ## more that could be done (TODO)
 	
 The methods for fixing a link to a non-org file are pretty weak.  [I](origDevBackground) suspect

@@ -8,6 +8,8 @@
 
 * [operating on a single file](operateOnOneFileCookbook)
 
-* [operate on every file in /home/username/Documents](operateOnEveryFileCookbook)
+* [operate on every file in /home/username/Documents, recursively](operateOnEveryFileCookbook)
+
+* [operate on every file in a folder you specify, recursively](operateOnEveryFileCookbook2)
 
 * [spider starting from a given file](spiderFromGivenFileCookbook)

@@ -2,7 +2,7 @@
 
 # operate on every file
 
-## `python -O orgFixLinks.py -unq -L debug -N 100 -t 60`
+## `python -O orgFixLinks.py -uHnq -L debug -N 100 -t 60`
 
 ### explanation of optional arguments
 
@@ -10,6 +10,8 @@
 will speed up execution at the risk of ignoring some errors
 
 #### [`-u, --userFixesLinks`](userFixesLink)
+
+#### [`-H, --addHeader`](addHeader)
 
 #### `-n, --noSpideringStopViaKeystroke`
 user cannot stop spidering by hitting enter key.

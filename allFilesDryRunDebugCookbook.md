@@ -18,6 +18,8 @@ required to do debug mode
 
 #### [`-u, --userFixesLinks`](userFixesLink)
 
+#### [`-H, --addHeader`](addHeader)
+
 #### [`-l, --showLog`](showLog)
 this is a mixed blessing.  on the one hand, you can inspect how each file would
 be rewritten.  on the other hand, having the script stop after each file and

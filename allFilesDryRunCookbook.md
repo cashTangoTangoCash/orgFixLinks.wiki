@@ -2,7 +2,7 @@
 
 # operate on every file, dry run
 
-## `python -O orgFixLinks.py -unDlq -L debug -N 100 -t 60`
+## `python -O orgFixLinks.py -uHnDlq -L debug -N 100 -t 60`
 
 ### explanation of required arguments
 
@@ -14,6 +14,8 @@ required to do a dry run
 #### [`-O`](skipAssert)
 
 #### [`-u, --userFixesLinks`](userFixesLink)
+
+#### [`-H, --addHeader`](addHeader)
 
 #### `-n, --noSpideringStopViaKeystroke`
 user cannot stop spidering by hitting enter key.

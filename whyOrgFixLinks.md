@@ -11,10 +11,10 @@ and have been trying to learn Python.  Kill two birds with one stone, right?
 
 This is a case of an [amateur](origDevBackground) scratching an itch.
 
-This script aspires to belong in this category: <http://orgmode.org/worg/org-tools/>
+This script aspires to belong to this category: <http://orgmode.org/worg/org-tools/>
 
-Fixing the broken links in your org files means rewriting your org files.
-Better be ready to restore from backups if the script goofs.  It's possible to
+Fixing the broken links in org files means rewriting the org files.
+A user must be ready to restore from backups if the script malfunctions.  It's possible to
 do a dry run and preview how a file will be rewritten.
 
 ## Long answer
@@ -44,7 +44,7 @@ time-consuming.
 What broke links to local files?  [I](origDevBackground) constantly think of
 better filenames.  [I](origDevBackground) constantly reorganize/rename
 folders.  [I](origDevBackground) almost never delete a file, because each one
-typically represents a thing [I](origDevBackground) want to make notes about.
+typically represents a topic [I](origDevBackground) want to continuously make notes about.
 
 After manually fixing broken links for months/years, [I](origDevBackground)
 got sick of it and wanted it done via computer automation.
@@ -57,7 +57,7 @@ because it seemed like a good practice problem for python scripting.
 1.  repair links inside org files to files on local disk
 
 2.  add a [header](header) to each org file consisting of a list of incoming links, outgoing
-    links, and tags
+    links, and tags.  These headers are not added by default.
 
 Tags in org mode: <http://orgmode.org/manual/Tags.html>
 
@@ -66,9 +66,9 @@ After the script operates on an org file, it looks like:
 ![Fig 2: a typical org file, after processing](2016-10-16_12-11-03TypicalAfterOrgFile.jpg)
 
 The [header](header) in Fig 2 is the tree with root `machine-generated
-indices; READ ONLY`.
+indices; READ ONLY`.  Headers are not added by default.
 
 **Fixing the broken links in your org files means rewriting your org files.
-Better be ready to restore from backups if the script goofs.**  It's possible to
+Please be ready to restore from backups if the script malfunctions**  It's possible to
 do a dry run and preview how a file will be rewritten.
 

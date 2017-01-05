@@ -8,7 +8,9 @@
 
 2.  if you installed a virtualenv, do a few steps in [virtualenv setup](virtualenvSetup)
 
-## in terminal, enter a desired version of: `python -O orgFixLinks.py -udDl -f /home/username/Documents/myOrgFilename.org -N 1`
+## configuration files and settings inside orgFixLinks.py for [blacklisting](blacklisting)
+
+## in terminal, enter a desired version of: `python -O orgFixLinks.py -uHdDl -f /home/username/Documents/myOrgFilename.org -N 1`
 
 ### explanation of required arguments
 
@@ -23,6 +25,8 @@ stop after 1 file
 #### [`-O`](skipAssert)
 
 #### [`-u, --userFixesLinks`](userFixesLink)
+
+#### [`-H, --addHeader`](addHeader)
 
 #### [`-d, --debug`](debugMode)
 

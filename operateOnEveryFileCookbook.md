@@ -8,6 +8,8 @@
 
 2.  if you installed a virtualenv, do a few steps in [virtualenv setup](virtualenvSetup)
 
+## configuration files and settings inside orgFixLinks.py for [blacklisting](blacklisting)
+
 ## choose one of the following:
 
 * [all files, dry run](allFilesDryRunCookbook)

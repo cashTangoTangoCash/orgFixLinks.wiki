@@ -6,10 +6,12 @@
 
 * move to python 3 since python 2 support will end
 
-* some users might not want script v.9 to change tags that are all caps to all
-  lowercase; this could become a command line option
+* ~~some users might not want script v.9 to change tags that are all caps to all
+  lowercase; this could become a command line option~~ This feature was
+  commented out.
 
-* [header](header) added to org files to be optional (some users might not want it)
+* ~~[header](header) added to org files to be optional (some users might not
+  want it)~~  Feature added.
 
 * links with a wildcard, such as `./wild*ard`; emacs knows what to do with such
   links, but orgFixLinks does not
@@ -20,10 +22,11 @@
 
 * python script to communicate with org mode instead of being entirely separate
 
-* replace python script with native emacs script
+* replace python script with native emacs script, or ideally capability is
+  simply added to core of emacs.
 
 * dry run mode: instead of reverting each org file immediately after processing,
-  revert them all at the end of the whole run.  this will remove the error
+  revert them all at the end of the whole run.  This should remove the error
   condition when database shows a file contains a unique ID, but the file on
   disk does not.
 
@@ -37,11 +40,10 @@
 
 * [add list of weblinks to header](weblinks)
 
-* was unable to quickly find a way to install sqlite in a virtualenv
+* preview of what overwritten org file will look like could show the diff in
+  e.g. meld
 
-* preview of what overwritten org file will look like could show the diff
-
-* ability to undo changes made to files on disk if user finds fault with result
+* ability to undo changes (undoing after script completes) made to files on disk if user finds fault with result
 
 * script seems much too long and complicated in view of what it does
 
@@ -53,11 +55,11 @@
   will be rewritten; script generally needs overhaul for user friendliness
 
 * current wiki is plagued by the kind of documentation [I](origDevBackground)
-  hate trying to read, like defining a thing as thing.  But it's so easy and
-  quick to write.
+  hate trying to read, like defining a thing as a thing.  But this lazy style is
+  so easy to fall into.
 
-* if a link without brackets is immediately followed by a period or a comma or
+* ~~if a link without brackets is immediately followed by a period or a comma or
   an apostrophe or double quotes or maybe other things, the script gets
-  confused; this is a regex issue
+  confused; this is a regex issue~~  Believe this problem is solved?
 
-* log file with debug statements ends up being really large; seems undesirable 
+* log file with debug statements ends up being really large; seems excessive

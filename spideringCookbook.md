@@ -2,7 +2,7 @@
 
 # spider starting from given file, actual run
 
-`python -O orgFixLinks.py -unlq -f /home/username/Documents/myFilename.org -L debug -N 100 -t 60`
+`python -O orgFixLinks.py -uHnlq -f /home/username/Documents/myFilename.org -L debug -N 100 -t 60`
 
 ### explanation of required arguments
 
@@ -14,6 +14,8 @@ a starting file must be identified in order to spider
 #### [`-O`](skipAssert)
 
 #### [`-u, --userFixesLinks`](userFixesLink)
+
+#### [`-H, --addHeader`](addHeader)
 
 #### `-n, --noSpideringStopViaKeystroke`
 user cannot stop spidering by hitting enter key.
